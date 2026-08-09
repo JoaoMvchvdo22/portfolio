@@ -1,59 +1,76 @@
-# AngularModernLab
+# Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.33.
+Personal developer portfolio built with modern Angular.
 
-## Development server
+This project serves both as my personal portfolio and as a practical environment for exploring modern Angular features and patterns.
 
-To start a local development server, run:
+## 🚀 Technologies
 
-```bash
-ng serve
-```
+- Angular 20
+- TypeScript
+- SCSS
+- Signals
+- Zoneless Change Detection
+- Lucide Icons
+- Simple Icons
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## ✨ Angular Features
 
-## Code scaffolding
+The project currently explores and uses modern Angular features such as:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Standalone Components
+- Signals
+- Signal Inputs (`input()`)
+- Computed Signals (`computed()`)
+- Built-in Control Flow (`@if`, `@for`, `@empty`)
+- Zoneless Change Detection
 
-```bash
-ng generate component component-name
-```
+More modern Angular features will be introduced as the project evolves.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🛠️ Running Locally
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Clone the repository and install the dependencies:
 
 ```bash
-ng test
+npm install
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Start the development server:
 
 ```bash
-ng e2e
+npm start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+The application will be available at:
 
-## Additional Resources
+```text
+http://localhost:4200
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📦 Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+The build artifacts will be generated in the `dist/` directory.
+
+## 🌐 Deployment
+
+Deployment infrastructure will be added in a future stage of the project.
+
+The planned architecture includes AWS services for:
+
+- Static hosting
+- CDN
+- HTTPS
+- Custom domain
+- Automated deployment
+
+## 📌 Status
+
+🚧 **Work in progress**
+
+The portfolio is being actively developed. New sections, features and modern Angular concepts will be added progressively.
