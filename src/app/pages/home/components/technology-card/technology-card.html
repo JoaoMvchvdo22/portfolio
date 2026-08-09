@@ -1,0 +1,28 @@
+<article class="technology-card">
+  <div class="technology-card__icon">
+    @if (technology().icon; as icon) {
+      <svg
+        class="technology-card__icon-image"
+        viewBox="0 0 24 24"
+        width="32"
+        height="32"
+        aria-hidden="true"
+      >
+        <path [attr.d]="icon.path"></path>
+      </svg>
+    } @else if (technology().iconPath; as iconPath) {
+      <img
+        class="technology-card__icon-image"
+        [src]="iconPath"
+        [alt]="technology().name + ' logo'"
+        width="32"
+        height="32"
+      />
+    }
+  </div>
+
+  <div class="technology-card__content">
+    <strong class="technology-card__name">{{ technology().name }}</strong>
+    <span class="technology-card__category">{{ technology().category }}</span>
+  </div>
+</article>

@@ -1,0 +1,61 @@
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__glow hero__glow--top" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--bottom" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow">Olá, eu sou <strong>João</strong></p>
+
+    <h1 id="hero-title" class="hero__title">
+      Desenvolvedor
+      <span>Full-Stack</span>
+    </h1>
+
+    <p class="hero__description">
+      Desenvolvo aplicações web modernas, performáticas e bem construídas
+      utilizando Angular, Java e Node.js.
+    </p>
+
+    <nav class="hero__actions" aria-label="Ações principais">
+      <a class="hero__button hero__button--primary" href="#projects">
+        Ver projetos
+        <lucide-icon [img]="ArrowRight" [size]="18" />
+      </a>
+      <a class="hero__button hero__button--secondary" href="#contact">
+        <lucide-icon [img]="Mail" [size]="18" />
+        Entrar em contato
+      </a>
+    </nav>
+  </div>
+
+  <div class="hero__detail" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</section>
+
+<section id="technologies" class="technologies" aria-labelledby="technologies-title">
+  <div class="technologies__content">
+    <header class="technologies__header">
+      <p class="technologies__eyebrow">Stack principal</p>
+      <h2 id="technologies-title">Tecnologias</h2>
+      <p class="technologies__description">
+        Ferramentas e tecnologias que utilizo para criar aplicações modernas e completas.
+      </p>
+    </header>
+
+    <div class="technologies__filters" aria-label="Filtrar tecnologias por categoria">
+      @for (category of categories; track category.value) {
+        <button class="technologies__filter" (click)="selectCategory(category.value)" [class.active]="selectedCategory() === category.value">
+          {{ category.label }}
+        </button>
+      }
+    </div>
+
+    <div class="technologies__grid">
+      @for (tech of filteredTechnologies(); track tech.name) {
+        <app-technology-card [technology]="tech" />
+      }
+    </div>
+  </div>
+</section>

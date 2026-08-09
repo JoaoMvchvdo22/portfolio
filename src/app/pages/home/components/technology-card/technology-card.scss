@@ -1,0 +1,81 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.technology-card {
+  display: flex;
+  min-height: 10rem;
+  height: 100%;
+  padding: 1.5rem;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.025);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+
+  &:hover {
+    border-color: rgba(158, 163, 255, 0.3);
+    background: rgba(124, 131, 255, 0.055);
+    transform: translateY(-3px);
+  }
+}
+
+.technology-card__icon {
+  display: inline-flex;
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(158, 163, 255, 0.14);
+  border-radius: 0.65rem;
+  background: rgba(124, 131, 255, 0.07);
+  color: #b8bcff;
+}
+
+.technology-card__icon-image {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
+svg.technology-card__icon-image {
+  fill: currentColor;
+}
+
+.technology-card__content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.technology-card__name {
+  color: #f4f5f7;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.technology-card__category {
+  margin-top: 0.4rem;
+  color: #8f919c;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .technology-card {
+    transition: none;
+  }
+}
